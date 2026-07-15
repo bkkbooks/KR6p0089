@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6p0089/v1
 canonical_location: https://kanripo.org/bkk/KR6p0089/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 雲棲淨土彙語
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0089_000.yaml, hash: 'sha256:f1cd5bc1cff445db1bb3cb0381754af0f2095408c3ec44ba90a255794b8c665d'}
-  - {seq: 1, filename: KR6p0089_001.yaml, hash: 'sha256:ea493971a9d9592ecaa3258318b87f4485faaab1b10b14c04196f6dde4f51faf'}
+  - {seq: 0, filename: KR6p0089_000.yaml, hash: 'sha256:3c2b3993b523119be6248804c3113506072a446658e87677f6b3fe1923944468'}
+  - {seq: 1, filename: KR6p0089_001.yaml, hash: 'sha256:4d533a5b6416aacdf54b3946ab34dee8c1830997c2edd99f32654a477da2e4de'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0089_000.markers.yaml, hash: 'sha256:d438a29081d38c356d129c361e9c6c66e34fe69faaf0a8bbb4f2c99d0d746c95'}
-  - {seq: 1, role: markers, filename: assets/KR6p0089_001.markers.yaml, hash: 'sha256:b3c9a35afd5f0b5d4ef364b4f20aba02c5143ad08768bb5375f14c668ef069b3'}
+  - {seq: 0, role: markers, filename: assets/KR6p0089_000.markers.yaml, hash: 'sha256:7149f91cd39f6efe7e8980c6fe7f9a64c22f6e827bcfe3d88139f06dead9e044'}
+  - {seq: 1, role: markers, filename: assets/KR6p0089_001.markers.yaml, hash: 'sha256:e7ad560bc4ae254e0a083fcc6a6d2f0aa0d3a84cdc28afa181a9b186047ca5c1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1677,4 +1677,7 @@ table_of_contents:
   label: No. 1170-D 淨土疑辨後䟦
   type: mulu
   level: 1
-hash: sha256:b7c7e4d2b5e100dc03c18a55b7788edcc3ab74507496cd681554bd1f1966937c
+hash: sha256:1a1309b6a04cae70368e139a3839f85a5e55756460c874447bb823115662b03f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
