@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0089_000.yaml, hash: 'sha256:3c2b3993b523119be6248804c3113506072a446658e87677f6b3fe1923944468'}
+  - {seq: 0, filename: KR6p0089_000.yaml, hash: 'sha256:04d683a5ec69f272de578a61b33cf794142e21e478b8284fda3b5d32858d4bd0'}
   - {seq: 1, filename: KR6p0089_001.yaml, hash: 'sha256:4d533a5b6416aacdf54b3946ab34dee8c1830997c2edd99f32654a477da2e4de'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0089_000.markers.yaml, hash: 'sha256:7149f91cd39f6efe7e8980c6fe7f9a64c22f6e827bcfe3d88139f06dead9e044'}
+  - {seq: 0, role: markers, filename: assets/KR6p0089_000.markers.yaml, hash: 'sha256:feae4c76bb4bf1818c727c0d6a6c2c131c1a906e96b2ccfe3293fed306d5ff68'}
   - {seq: 1, role: markers, filename: assets/KR6p0089_001.markers.yaml, hash: 'sha256:e7ad560bc4ae254e0a083fcc6a6d2f0aa0d3a84cdc28afa181a9b186047ca5c1'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6p0089_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 目錄
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0089_X_000-mulu-2
     span:
-    - front
+    - body
     - 851
     - 851
   label: 蓮池大師像贊
@@ -1677,7 +1677,7 @@ table_of_contents:
   label: No. 1170-D 淨土疑辨後䟦
   type: mulu
   level: 1
-hash: sha256:1a1309b6a04cae70368e139a3839f85a5e55756460c874447bb823115662b03f
+hash: sha256:3b125b1478dbf72afd79197e47efb49a7f1bcdd3f944f277caab4475f3798ec1
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
